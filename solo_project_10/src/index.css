@@ -1,0 +1,144 @@
+/* =========================================================
+   DIGITAL BUSINESS CARD
+
+   Check these against the Figma file before you submit:
+     page      #23252C
+     card      #1A1B21
+     footer    #161619
+     role      #F596D3
+     body text #DCDCDC
+     linkedin  #5093E2
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1.5rem 1rem;
+  background-image: url("./images/background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  height: 100vh;
+}
+
+.card {
+  width: 19.75rem;              /* 316px */
+  margin: 0 auto;
+  background-color: #24262e;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 0px 1000px grey ;
+}
+
+/* ---------- Info ---------- */
+
+.info {
+  text-align: center;
+}
+
+.info--photo {
+  display: block;
+  padding: 15px 15px;
+  width: 317px;
+  object-fit: cover;
+}
+
+.info--name {
+  margin: 1.25rem 0 0 0;
+  font-size: 1.2rem;        /* 25px */
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.info--role {
+  margin: 0.35rem 0 0 0;
+  font-size: 0.7rem;        /* 13px */
+  font-weight: 400;
+  color: #d7c466;
+  text-shadow: 0 0 5px white;
+}
+
+.info--buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.25rem 0 2rem 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 7.1875rem;            /* 115px */
+  padding: 0.5rem 0;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: filter 0.15s ease;
+}
+
+.btn:hover {
+  filter: brightness(0.82);
+}
+
+.btn--email {
+  background-color: #FFFFFF;
+  color: #374151;
+}
+
+.btn--linkedin {
+  background-color: #437616;
+  color: #FFFFFF;
+}
+
+/* ---------- About + Interests ---------- */
+
+.text-block {
+  padding: 0 2.1rem;
+  margin-bottom: 1.25rem;
+}
+
+.text-block--heading {
+    margin: 0 0 0.25rem 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #7a8f67;
+    text-shadow: 0 0 5px black;
+}
+
+.text-block--body {
+    margin: 0;
+    font-size: 0.65rem;          /* 10.24px in the Figma */
+    line-height: 1.55;
+    color: #DCDCDC;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    height: 3.75rem;
+    background-color: #161619;
+    margin-top: 2rem;
+}
+
+.footer a {
+    color: #918E9B;
+    font-size: 1.5rem;
+    transition: color 0.15s ease;
+}
+
+.footer a:hover {
+    color: #FFFFFF;
+}
